@@ -16,6 +16,12 @@ body{
     justify-content: space-between;
 
 }
+.purp-rectangle{
+    background-color: #7f8cf4;
+    padding: 10px 20px;
+    width: auto;
+    height: auto;
+}
 .logo{
     color: #ffff;
     font-size: 16px;
