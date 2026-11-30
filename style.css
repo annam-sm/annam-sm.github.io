@@ -158,6 +158,8 @@ body{
   width: 180px;
   height: 400;
   border-radius: 5%;
+  padding: 10px 10px;
+ background-color: #BCEFEC;
   overflow: hidden;
   flex-shrink: 0;
   display: flex;
