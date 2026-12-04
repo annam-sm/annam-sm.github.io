@@ -319,7 +319,16 @@ body{
     margin-right: auto;
     margin-left: auto;
 }
- 
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 60px;
+    margin-bottom: 50px;
+    gap: 10px;
+    justify-content: first baseline
+}
 
 @media screen and (min-width: 768px) {
     .container {
