@@ -270,64 +270,43 @@ body{
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 .color-box-darkpurp{
     background-color: #160F35;
-    text-align: center;
-    padding: 60px;
+    color: #ffffff;
+    padding: 30px 45px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 250px;
 }
-.color-box-darkpurp a{
-    color: white;
-    text-decoration: none;
+.footer {
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
 }
-.color-box-darkpurp a:hover{
-    color: #E6CAFA;
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 4px;
-}
-.color-box-darkpurp a:active{
-    cursor:pointer;
-    color: #93DDDB;
-}
-.color-box-darkpurp p{
-    color: white !important;
-    font-size: 14px;
-    font-weight: bold;
-    margin-bottom: 15px;
-}
-.center-text{
-    text-align: center;
-}
-.shrink-me-vinyl{
-    display: block;
-    width: 100%;
-    Max-width: 800px;
-    height: auto;
-    margin-right: auto;
-    margin-left: auto;
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
-.footer{
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-    padding: 60px;
-    margin-bottom: 50px;
-    gap: 10px;
-    justify-content: first baseline
+.color-box-darkpurp a {
+  color: #e2e0eb;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.color-box-darkpurp a:hover {
+  color: #E6CAFA;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.color-box-darkpurp a:active {
+  cursor: pointer;
+  color: #93DDDB;
 }
 
 @media screen and (min-width: 768px) {
