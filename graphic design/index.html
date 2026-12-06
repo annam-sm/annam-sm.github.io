@@ -4,32 +4,57 @@
         <title>
             Anna Moreno's Portfolio Site
         </title>
-         <link rel="stylesheet" href="../style.css"/>    
+        <link rel="stylesheet" href="../style.css"/>    
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
           <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" 
           rel="stylesheet">
+          <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+            <script>
+                $("document").ready(
+                    function() {
+                        $(".hamburger").click(() => $(".navbar").slideToggle());
+                        $(".closex").click(() => $(".navbar").fadeOut());
+                    }
+                )
+            </script>
     </head>
-     <body>
-        <div>
-          <!-- this is the navigation bar info, h1 will be logo-->
-                <a href="/">Anna Moreno</a>
+    <body>
+        <header class="site-header"> 
+            <div class="header-row">
+                 <div class="hamburger"> &#9776;</div> 
+                 <a class="logo" href="/">Anna Moreno </a> </div>
                 <div class="navbar">
+                    <div class="closex"> &#x2715; </div>
                     <a class="graph graphicdesign" href="/graphic design">Graphic Design</a>
                     <a class="illu illustrations " href="/illustrations">Illustrations</a>
                     <a class="mix mixmedia" href="/mixedmedia">Mixed Media</a>
                     <a class="aboutme about-me" href="/aboutme">About Me</a>
+                 </div>
+         </header>
+
+
+              <div class="hero-container"> 
+            <img src="/assets/port header.png" alt="Anna Moreno Artwork" class="hero-img">
+         </div>
+            <div class="purp-rectangle"> </div>
+
+
+            <div class="first-color-box">
+                <div class="text-content">
+                    <h1 class="heading"> Hello,</br>  I'm Anna Moreno! </h1>
+                    <p class="size" > I am a Visual Designer who enjoys challenging her creative skills and 
+                        problem solving to create meaningful experiences and impactful impressions through design.</p>
+                    <p class="size"> I enjoy arts and crafts, video games, illustrating, and cooking!</p>
+                    <a class="read-more-button" href="/aboutme"> <b>Read more here!</b></a>
+                   </div> 
+                   <div class="circle-placeholder">
+                    <img src="/assets/photo.JPG" alt="Anna Moreno">
                 </div>
-               <br/>
-               <h3> Graphic Design </h3>
-               <br/>
-                 <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing
-                 elit, sed do eiusmod tempor incididunt ut labore et 
-                 dolore magna aliqua. Ut enim ad minim veniam, quis 
-                 nostrud exercitation ullamco laboris nisi ut aliquip
-                </p>
-               
+            </div>
+                 
+        <!--images-->
+
                         <div class="shrink">
                                 <img src="../assets/GD Vinyl.png" alt="my image" class="shrink-me-vinyl"/>
                         </div> 
