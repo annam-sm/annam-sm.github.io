@@ -309,16 +309,7 @@ body{
   color: #93DDDB;
 }
 
-.header-row{
-    background-color: #7f8cf4;
-    padding: 10px 20px;
-   width: auto;
-   height: auto;
-   display:flex;
-    align-items: center;
-    justify-content: space-between;
 
-}
 
  .GDheader-row{
     background-color: #EAC9FE;
@@ -329,18 +320,40 @@ body{
     align-items: center;
     justify-content: space-between;
 }
-.darkpink-rectangle{
+
+
+.darkpink-container{
     background-color: #C27AC5;
-    padding: 10px 20px;
-    width: auto;
-    height: auto;
+    color:white;
+    padding: 60px;
 }
-
-
-
-
-
-
+.header{
+    font-size: 42px;
+    font-weight: bold;
+    margin-left: 15px;
+}
+.subheader{
+    font-size: 30px;
+    margin-left: 15px;
+    margin-top: 15px;
+    margin-bottom: 60px;
+}
+.pagesimage-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    margin-bottom: 55px;
+}
+.pagesimage-box{
+    background-color: white;
+    width: 45%;
+    height: 355px;
+}
+.description{
+    text-align: left;
+    margin-bottom: 30px;
+    max-width: 800px;
+}
 
 
 
