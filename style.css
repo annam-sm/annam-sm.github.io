@@ -327,6 +327,11 @@ body{
     color:white;
     padding: 60px;
 }
+.white-container{
+    background-color: white;
+    color:white;
+    padding: 60px;
+}
 .header{
     font-size: 42px;
     font-weight: bold;
@@ -345,10 +350,14 @@ body{
     margin-bottom: 55px;
 }
 .pagesimage-box{
-    background-color: white;
     width: 45%;
-    height: 355px;
+    height: 225px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
+
 .description{
     text-align: left;
     margin-bottom: 30px;
