@@ -321,7 +321,6 @@ body{
     justify-content: space-between;
 }
 
-
 .darkpink-container{
     background-color: #C27AC5;
     color:white;
@@ -363,8 +362,6 @@ body{
     margin-bottom: 15px;
     max-width: 800px;
 }
-
-
 
 
 @media screen and (min-width: 768px) {
