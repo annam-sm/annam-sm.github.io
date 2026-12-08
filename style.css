@@ -375,7 +375,7 @@ body{
     color:white;
     padding: 60px;
 }
-.white-container{
+.white-container2{
     background-color: white;
     color:#A353DD;
     padding: 60px;
@@ -411,7 +411,25 @@ body{
     margin-bottom: 15px;
     max-width: 800px;
 }
-
+.MIXEDheader-row{
+    background-color: #514588;
+    padding: 10px 20px;
+   width: auto;
+   height: auto;
+   display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.dark-container{
+    background-color: #362D62;
+    color:white;
+    padding: 60px;
+}
+.white-container3{
+    background-color: white;
+    color:#362D62;
+    padding: 60px;
+}
 
 
 
