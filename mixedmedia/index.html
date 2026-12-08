@@ -9,71 +9,174 @@
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
           <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" 
           rel="stylesheet">
+          <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+            <script>
+                $("document").ready(
+                    function() {
+                        $(".hamburger").click(() => $(".navbar").slideToggle());
+                        $(".closex").click(() => $(".navbar").fadeOut());
+                    }
+                )
+            </script>
     </head>
-     <body>
-       <div>
-          <!-- this is the navigation bar info-->
-                <a href="/">Anna Moreno</a>
+    <body>
+        <header class="site-header"> 
+            <div class="ILLUheader-row">
+                 <div class="hamburger"> &#9776;</div> 
+                 <a class="logo" href="/">Anna Moreno </a> </div>
                 <div class="navbar">
+                    <div class="closex"> &#x2715; </div>
                     <a class="graph graphicdesign" href="/graphic design">Graphic Design</a>
                     <a class="illu illustrations " href="/illustrations">Illustrations</a>
                     <a class="mix mixmedia" href="/mixedmedia">Mixed Media</a>
                     <a class="aboutme about-me" href="/aboutme">About Me</a>
+                 </div>
+         </header>
+
+
+        <div class="hero-container"> 
+            <img src="/assets/ILLU.png" alt="Anna Moreno Artwork" class="hero-img">
+        </div>
+        
+        <!--1st section-->
+
+        <div class="lightpink-container"> 
+                <div class="header"> COLIBRI BIRTHDAY CARD </div>
+                <div class="subheader"> Personal Project </div>
+                <div class="pagesimage-container"> 
+                        <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/Colibri Front.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                         <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/Colibri Back.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
                 </div>
-               <br/>
-               <h3> Mixed Media </h3>
-               <br/>
-            <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing
-                 elit, sed do eiusmod tempor incididunt ut labore et 
-                 dolore magna aliqua. Ut enim ad minim veniam, quis 
-                 nostrud exercitation ullamco laboris nisi ut aliquip
-            </p>
-            <br/>
-                            <div class="shrink">
-                                    <img src="../assets/alebrije.png" alt="my image" class="shrink-me-vinyl"/>
-                            </div> 
-                                        <p class="center-text">
-                                                <b>Mi Nativo Alebrije </b>
-                                        </p>
-                            <div class="shrink">
-                                    <img src="../assets/Ram Skull.png" alt="my image" class="shrink-me-vinyl"/>
-                            </div> 
-                                        <p class="center-text">
-                                                <b>Ram Skull Still Life </b>
-                                        </p>
-                            <div class="shrink">
-                                    <img src="../assets/harriet temp.png" alt="my image" class="shrink-me-vinyl"/>
-                            </div> 
-                                        <p class="center-text">
-                                                <b>Harriet Tubman Portrait</b>
-                                        </p>
-                            <div class="shrink">
-                                    <img src="../assets/skull temp.png" alt="my image" class="shrink-me-vinyl"/>
-                            </div> 
-                                        <p class="center-text">
-                                                <b>Skull Soft Pastel</b>
-                                        </p>
-                            <div class="shrink">
-                                    <img src="../assets/still life temp.png" alt="my image" class="shrink-me-vinyl"/>
-                            </div> 
-                                        <p class="center-text">
-                                                <b>Still Life Composition</b>
-                                        </p>
-                <br/>
-              <div class="color-box-darkgreen">
-                    <p> asm029@uark.edu</p>
-                    <p> Based in Fayetteville, AR</p>
-                    <p> Copyright © 2026 Anna Moreno. All rights reserved.</p>
-                    <a href = "https://www.linkedin.com/in/anna-moreno-44303n00/"
-                         target = "_blank"
-                         rel="noopener noreferrer"> Linkedin </a>
-          <!-- this is the navigation bar info-->
-                    <a href="/">Home</a>
-                    <a href="/graphic design">Graphic Design</a>
-                    <a href="/illustrations">Illustrations</a>
-                    <a href="/mixedmedia">Mixed Media</a>
-                    <a href="/aboutme">About Me</a>    
+                <div class="description"> This birthday card was a personal project I gave 
+                        myself as a gift for my Mom's birthday. This summer she has been into
+                        feeding the hummingbirds in our backyard and I decided I would create
+                        a special gift for her. "Colibri" is hummingbird in spanish, and I
+                        decide to make this design inspired by traditional mexican patterns 
+                        with a more feminine vibe. 
+                 </div>
+        </div>
+
+         <!--2nd section-->
+
+         <div class="white-container"> 
+                <div class="header"> FRIDA KAHLO PRINT </div>
+                <div class="subheader"> Printmaking Project </div>
+                <div class="pagesimage-container"> 
+                        <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/Print Illustration.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                </div>
+                <div class="description"> This project was my second assignment in my printmaking class
+                        where the goal was to practice printing with only two inks. 
+                 </div>
+        </div>
+
+ <!--3rd section-->
+
+        <div class="lightpink-container"> 
+                <div class="header"> ILLUSTRATION WORKBOOK </div>
+                <div class="subheader"> Nonprofit Project </div>
+                <div class="pagesimage-container"> 
+                        <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/workbook temp.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                         <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/workbook 2.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                </div>
+                <div class="description"> While I was interning at a nonprofit, I was assigned with 
+                        the task of designing an illustrated coloring workbook that covered plants
+                        and bioluminiscence in nature.  
+                 </div>
+                <div class="description"> For this, I wanted it to be fun coloring what each page 
+                        specifically talked about while also spreading fun facts. So, with help of 
+                        another designer, we created multiple flower and bioluminescent animals that
+                         we ould use throughout the coloring workbook.
+                 </div>
+        </div>
+
+ <!--4th section-->
+
+         <div class="white-container"> 
+                <div class="header"> MONARCH BROCHURE </div>
+                <div class="subheader"> Entomology Project </div>
+                <div class="pagesimage-container"> 
+                        <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/monarch.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                         <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/monarch second img.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                </div>
+                <div class="description"> This brochure was made for my Entomology class where we 
+                        focused on talking about an endangered species of our choosing, information 
+                        on them, what is happening, and what we shold know through our own means.
+                        As an art student, I decided to create a brochure/infographic about Monarch 
+                        Butterflies, their life cycle and navigation, why they are endanegered, and 
+                        an important monarch butterfly activist and his work. 
+                 </div>
+        </div>
+
+<!--5th section-->
+
+        <div class="lightpink-container"> 
+                <div class="header"> MENTAL HEALTH AWARENESS STICKERS </div>
+                <div class="subheader"> Sticker Campaign </div>
+                <div class="pagesimage-container"> 
+                        <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/sticker.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                         <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/second sticker.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                </div>
+                <div class="description"> This project was assigned to me by the Student Success Team 
+                        as a way to promote healthy habits to college students the following semester. 
+                        I created a set of 10 stickers, each with the same mascot doing diffrent activities
+                        to represent the different healthy habitats that he success team 
+                        wanted to promote. 
+
+                 </div>
+        </div>
+
+        <!--footer info-->
+          <div class="color-box-darkpurp">
+                    <div class="footer">
+                        <p>asm029@uark.edu</p>
+                        <p>Based in Fayetteville, AR</p>
+                        <p>© 2026 Anna Moreno.<br>All rights reserved</p>
+                    </div>
+                      <div class="footer"> 
+                    <div class="footer-links">
+                        <a href="/">Home</a>
+                        <a href="/graphic design">Graphic Design</a>
+                        <a href="/illustrations">Illustrations</a>
+                        <a href="/mixedmedia">Mixed Media</a>
+                        <a href="/aboutme">About Me</a>
+                </div>
+                </div>
                 </div>
             </div>
     </body>
