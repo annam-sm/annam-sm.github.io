@@ -309,8 +309,6 @@ body{
   color: #93DDDB;
 }
 
-
-
  .GDheader-row{
     background-color: #EAC9FE;
     padding: 10px 20px;
@@ -362,6 +360,59 @@ body{
     margin-bottom: 15px;
     max-width: 800px;
 }
+
+.ILLUheader-row{
+    background-color: #E1B1FE;
+    padding: 10px 20px;
+   width: auto;
+   height: auto;
+   display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.lightpink-container{
+    background-color: #E1B1FE;
+    color:white;
+    padding: 60px;
+}
+.white-container{
+    background-color: white;
+    color:#A353DD;
+    padding: 60px;
+}
+.header{
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 15px;
+}
+.subheader{
+    font-size: 20px;
+    margin-left: 15px;
+    margin-top: 15px;
+    margin-bottom: 40px;
+}
+.pagesimage-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    margin-bottom: 55px;
+}
+.pagesimage-box{
+    width: 45%;
+    height: 225px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.description{
+    text-align: left;
+    margin-bottom: 15px;
+    max-width: 800px;
+}
+
+
 
 
 @media screen and (min-width: 768px) {
