@@ -9,65 +9,201 @@
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
           <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" 
           rel="stylesheet">
+          <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+            <script>
+                $("document").ready(
+                    function() {
+                        $(".hamburger").click(() => $(".navbar").slideToggle());
+                        $(".closex").click(() => $(".navbar").fadeOut());
+                    }
+                )
+            </script>
     </head>
-     <body>
-        <div>
-          <!-- this is the navigation bar info-->
-                <a href="/">Anna Moreno</a>
+    <body>
+        <header class="site-header"> 
+            <div class="GDheader-row">
+                 <div class="hamburger"> &#9776;</div> 
+                 <a class="logo" href="/">Anna Moreno </a> </div>
                 <div class="navbar">
+                    <div class="closex"> &#x2715; </div>
                     <a class="graph graphicdesign" href="/graphic design">Graphic Design</a>
                     <a class="illu illustrations " href="/illustrations">Illustrations</a>
                     <a class="mix mixmedia" href="/mixedmedia">Mixed Media</a>
                     <a class="aboutme about-me" href="/aboutme">About Me</a>
+                 </div>
+         </header>
+
+
+        <div class="hero-container"> 
+            <img src="/assets/GD Photo.png" alt="Anna Moreno Artwork" class="hero-img">
+        </div>
+        
+        <!--1st section-->
+
+        <div class="darkpink-container"> 
+                <div class="header"> AIGA HALLOWEEN TICKET </div>
+                <div class="subheader"> AIGA RSO Event </div>
+                <div class="pagesimage-container"> 
+                        <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/aiga ticket.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                         <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/AIGA back.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
                 </div>
-               <br/>
-               <h3> Illustrations </h3>
-            <br/>
-            <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing
-                 elit, sed do eiusmod tempor incididunt ut labore et 
-                 dolore magna aliqua. Ut enim ad minim veniam, quis 
-                 nostrud exercitation ullamco laboris nisi ut aliquip
-            </p>
-            <br/>
-                        <div class="shrink">
-                                <img src="../assets/colibri.png" alt="my image" class="shrink-me-vinyl"/>
-                        </div> 
-                                    <p class="center-text">
-                                            <b>Colibri Birthday Card Illustration</b>
-                                    </p>
-                        <div class="shrink">
-                                <img src="../assets/workbook temp.png" alt="my image" class="shrink-me-vinyl"/>
-                        </div> 
-                                    <p class="center-text">
-                                            <b> Coloring Workbook </b>
-                                    </p>
-                        <div class="shrink">
-                                <img src="../assets/monarch.png" alt="my image" class="shrink-me-vinyl"/>
-                        </div> 
-                                    <p class="center-text">
-                                            <b>Monarch Butterfly Pamphlet Cover</b>
-                                    </p>
-                        <div class="shrink">
-                                <img src="../assets/Print Illustration.png" alt="my image" class="shrink-me-vinyl"/>
-                        </div> 
-                                    <p class="center-text">
-                                            <b>Frida Kahlo Print</b>
-                                    </p>
-                <br/>
-              <div class="color-box-darkgreen">
-                    <p> asm029@uark.edu</p>
-                    <p> Based in Fayetteville, AR</p>
-                    <p> Copyright © 2026 Anna Moreno. All rights reserved.</p>
-                    <a href = "https://www.linkedin.com/in/anna-moreno-44303n00/"
-                         target = "_blank"
-                         rel="noopener noreferrer"> Linkedin </a>
-          <!-- this is the navigation bar info-->
-                    <a href="/">Home</a>
-                    <a href="/graphic design">Graphic Design</a>
-                    <a href="/illustrations">Illustrations</a>
-                    <a href="/mixedmedia">Mixed Media</a>
-                    <a href="/aboutme">About Me</a>    
+                <div class="description"> AIGA, a graphic design student RSO at UARK, hosted 
+                        a halloween event for the entering graphic design sophmores called
+                        ctrl+alt+shriek!
+                 </div>
+                 <div class="description"> For the event I want in charge of one of the marketing
+                        materials: the tickets. The tickets served as marketing material and 
+                        as a safe keeping the new graphic designs can take home.
+                 </div>
+        </div>
+
+         <!--2nd section-->
+
+         <div class="white-container"> 
+                <div class="header"> ICONS FOR AWARENESS </div>
+                <div class="subheader"> Identity Systems Project </div>
+                <div class="pagesimage-container"> 
+                        <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/Icons.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                         <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/icons mockup.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                </div>
+                <div class="description"> The first project my class had to tackle in our 
+                        Identity Systems class was creating an icon set. These icons were supposed
+                        to be made in regard to an issue we cared about.
+                 </div>
+                 <div class="description"> The social issue I wanted to talk about was 
+                        Immigrant Struggles. I wanted to take about struggle immigrants face
+                        on a daily that news outlets dont focus on. Rather than a political take,
+                        I approached this project more raw, emotional, and bring awareness to
+                        the underlying psychological stress that immigrants face on a daily basis.
+                 </div>
+        </div>
+
+ <!--3rd section-->
+
+        <div class="darkpink-container"> 
+                <div class="header"> HUAYIN GE 花隐阁</div>
+                <div class="subheader"> Identity Systems Project </div>
+                <div class="pagesimage-container"> 
+                        <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/huayin ge.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                         <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/huayin mockup.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                </div>
+                <div class="description"> The goal of this project is to develop a visual identity 
+                        inspired by a fictional word. This could be done by either rebranding an 
+                        existing entity within the world or expanding on it. 
+                 </div>
+                 <div class="description"> For this, I wanted to combine deep historical research with 
+                        world-building and design that could translate to the modern world. I decided 
+                        to expand the universe of the popular anime set in Ancient China (primarily Ming
+                         Dynasty), The Apothecary Diaries, by designing a luxury tea brand tailored for 
+                         the imperial court and nobility. 
+
+                 </div>
+        </div>
+
+ <!--4th section-->
+
+         <div class="white-container"> 
+                <div class="header"> UNO REVERSE POSTERS </div>
+                <div class="subheader"> Identity Systems Project </div>
+                <div class="pagesimage-container"> 
+                        <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/poster 1.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                         <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/poster 2.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                </div>
+                <div class="description"> In this project, we had to do a reverse concept
+                         and style of our previous project, mine having been the Huayin Ge
+                         project. With this in mind, this project had to be raw, textured,
+                          colorful, and contain movement. 
+                 </div>
+                 <div class="description"> One of my hobbies is dancing, along with this is 
+                        watching street dance battles and learning about the variety of dance
+                        styles. Since street dance tends to lean toeard that raw, unrefined, 
+                        textured style, I decided to design posters for a dance competition
+                        called "WRECKED."
+                 </div>
+        </div>
+
+<!--5th section-->
+
+        <div class="darkpink-container"> 
+                <div class="header"> VINYL DESIGN </div>
+                <div class="subheader"> Music Ideation Design </div>
+                <div class="pagesimage-container"> 
+                        <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/sun.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                         <div class="pagesimage-box">
+                                <div class="hero-container3"> 
+                                        <img src="/assets/night.png" alt="Anna Moreno Artwork" 
+                                        class="hero-img"></div>
+                                </div>
+                </div>
+                <div class="description"> The goal of this project is to create a vinyl design
+                        for one of our favorite artists music. I chose to design a front and back
+                        twin design for an artist called Santana. I chose him because I wanted to
+                        challenge not only my illustration skills but also represent his, and my 
+                        own culture. 
+
+                 </div>
+                 <div class="description"> I chose two songs from discography: Smooth 
+                        and Corazon Espinado. Both of these songs are upbeat but have 
+                        different meaning behnd their lyrics. Smooth was more bright and 
+                        romantic, while Corazon Espinado talks about heartbreak. As a 
+                        result, I wanted to represent these lyrics visually like the Sun 
+                        and Moon, showcasing their similar yet distinct meanings. 
+
+                 </div>
+        </div>
+
+        <!--footer info-->
+          <div class="color-box-darkpurp">
+                    <div class="footer">
+                        <p>asm029@uark.edu</p>
+                        <p>Based in Fayetteville, AR</p>
+                        <p>© 2026 Anna Moreno.<br>All rights reserved</p>
+                    </div>
+                      <div class="footer"> 
+                    <div class="footer-links">
+                        <a href="/">Home</a>
+                        <a href="/graphic design">Graphic Design</a>
+                        <a href="/illustrations">Illustrations</a>
+                        <a href="/mixedmedia">Mixed Media</a>
+                        <a href="/aboutme">About Me</a>
+                </div>
+                </div>
                 </div>
             </div>
     </body>
