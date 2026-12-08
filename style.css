@@ -439,7 +439,12 @@ body{
     align-items: center;
     justify-content: space-between;
 }
-
+.cyan-rectangle{
+    background-color: #73D2CC;
+    padding: 10px 20px;
+    width: auto;
+    height: auto;
+}
 
 @media screen and (min-width: 768px) {
     .container {
