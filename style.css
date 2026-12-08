@@ -430,7 +430,15 @@ body{
     color:#362D62;
     padding: 60px;
 }
-
+.ABTheader-row{
+    background-color: #73D2CC;
+    padding: 10px 20px;
+   width: auto;
+   height: auto;
+   display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
 
 
 @media screen and (min-width: 768px) {
