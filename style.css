@@ -309,7 +309,7 @@ body{
   color: #93DDDB;
 }
 
- .GDheader-row{
+ .header-row.GDheader-row{
     background-color: #EAC9FE;
     padding: 10px 20px;
    width: auto;
@@ -318,7 +318,6 @@ body{
     align-items: center;
     justify-content: space-between;
 }
-
 .darkpink-container{
     background-color: #C27AC5;
     color:white;
@@ -491,7 +490,26 @@ body{
             font-size: 14px;
             color: #fff;
         }
+.GDheader-row{
+    background-color: #EAC9FE;
+    padding: 10px 20px;
+   width: auto;
+   height: auto;
+   display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.GDheader-row{
+    background-color: #EAC9FE;
+    padding: 10px 20px;
+   width: auto;
+   height: auto;
+   display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
  }
+
 
 @media screen and (min-width: 700px) {
     .illu,
