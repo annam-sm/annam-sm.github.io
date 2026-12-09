@@ -382,28 +382,28 @@ body{
     font-size: 30px;
     font-weight: bold;
     margin-left: 15px;
+    margin-bottom: 5px;
 }
 .subheader{
     font-size: 20px;
     margin-left: 15px;
     margin-top: 15px;
-    margin-bottom: 40px;
+    margin-bottom: 20px;
 }
 .pagesimage-container{
     display: flex;
     justify-content: space-between;
-    gap: 60px;
-    margin-bottom: 55px;
+    gap: 10px;
+    margin-bottom: 20px;
 }
 .pagesimage-box{
     width: 45%;
-    height: 225px;
+    height: 500px;
     overflow: hidden;
     display: flex;
     justify-content: center;
     align-items: center;
 }
-
 .description{
     text-align: left;
     margin-bottom: 10px;
@@ -443,11 +443,7 @@ body{
     width: auto;
     height: auto;
 }
-.hero-container4{
-    width: 75%;
-    height: 240px;
-    overflow: hidden;
-}
+
 
 
 
