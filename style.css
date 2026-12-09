@@ -106,10 +106,6 @@ body{
     background-color: #5479C8;
 }
 
-
-
-
-
 .hero-container{
     width:100%;
     overflow: hidden;
@@ -172,7 +168,6 @@ body{
   border-radius: 1%;
   object-fit: cover;
 }
-
 
 .skills-container{
     display: flex;
@@ -510,35 +505,16 @@ body{
     }
 .heading{
     font-size: 40px;
-    margin-top:0;
-    margin-bottom: 24px;
 }
 .size{
     font-size: 20px;
-    line-height: 1.4;
-    margin-bottom: 20px;
 }
 .read-more-button{
-    display: inline-block;
-    margin-top: 15px;
-    padding: 12px 24px;
-    background-color: #BCEFEC;
-    color: #005C96;
     font-size: 20px;
-    border-radius: 50px;
-    text-decoration:none;
 }
 .circle-placeholder {
   width: 300px;
   height: 450;
-  border-radius: 5%;
-  padding: 10px 10px;
- background-color: #BCEFEC;
-  overflow: hidden;
-  flex-shrink: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
 .skills-container{
     font-size: 20px;
@@ -554,6 +530,8 @@ body{
 }
  }
 
+
+
 @media screen and (min-width: 1400px) {
     .illu,
     .graph,
@@ -564,40 +542,18 @@ body{
     }
     .heading{
     font-size: 50px;
-    margin-top:0;
-    margin-bottom: 24px;
 }
 .size{
     font-size: 24px;
-    line-height: 1.4;
-    margin-bottom: 20px;
 }
 .read-more-button{
-    display: inline-block;
-    margin-top: 15px;
-    padding: 12px 24px;
-    background-color: #BCEFEC;
-    color: #005C96;
     font-size: 20px;
-    border-radius: 50px;
-    text-decoration:none;
 }
 .circle-placeholder {
   width: 370px;
   height: 500;
-  border-radius: 5%;
-  padding: 10px 10px;
- background-color: #BCEFEC;
-  overflow: hidden;
-  flex-shrink: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
 }
-
-
-
 
 
 @media screen and (min-width: 1600px) {
@@ -610,34 +566,15 @@ body{
     }
     .heading{
     font-size: 55px;
-    margin-top:0;
-    margin-bottom: 24px;
 }
 .size{
     font-size: 28px;
-    line-height: 1.4;
-    margin-bottom: 20px;
 }
 .read-more-button{
-    display: inline-block;
-    margin-top: 15px;
-    padding: 12px 24px;
-    background-color: #BCEFEC;
-    color: #005C96;
     font-size: 22px;
-    border-radius: 50px;
-    text-decoration:none;
 }
 .circle-placeholder {
   width: 450px;
   height: 570;
-  border-radius: 5%;
-  padding: 10px 10px;
- background-color: #BCEFEC;
-  overflow: hidden;
-  flex-shrink: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
 }
