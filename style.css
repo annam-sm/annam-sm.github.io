@@ -350,6 +350,7 @@ body{
 }
 
 .description{
+    font-size: 18px;
     text-align: left;
     margin-bottom: 18px;
     max-width: 800px;
@@ -398,11 +399,6 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-}
-.description{
-    text-align: left;
-    margin-bottom: 10px;
-    max-width: 800px;
 }
 .header-row.MIXEDheader-row{
     background-color: #514588;
@@ -528,6 +524,15 @@ body{
     width:70%;
     overflow: hidden;
 }
+.description{
+    font-size: 20px;
+}
+.header{
+    font-size: 34px;
+}
+.subheader{
+    font-size: 24px;
+}
  }
 
 
@@ -553,6 +558,15 @@ body{
   width: 370px;
   height: 500;
 }
+.description{
+    font-size: 22px;
+}
+.header{
+    font-size: 38px;
+}
+.subheader{
+    font-size: 28px;
+}
 }
 
 
@@ -576,5 +590,14 @@ body{
 .circle-placeholder {
   width: 450px;
   height: 570;
+}
+.description{
+    font-size: 24px;
+}
+.header{
+    font-size: 42px;
+}
+.subheader{
+    font-size: 32px;
 }
 }
